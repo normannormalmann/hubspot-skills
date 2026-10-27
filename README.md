@@ -6,7 +6,7 @@ A collection of [Claude Skills](https://docs.claude.com/en/docs/agents-and-tools
 
 | Skill | Language | Purpose |
 |---|---|---|
-| [`hubspot-sequences`](hubspot-sequences/) | English | Build, edit, test and auto-enroll HubSpot sequences (Sales Hub) via n8n/API |
+| [`hubspot-sequences`](hubspot-sequences/) | English | Build, edit and test HubSpot sequences (Sales Hub) and auto-enroll contacts via n8n/API |
 | [`hubspot-sequenzen`](hubspot-sequenzen/) | Deutsch | Same skill in German |
 
 Install only one language version – both trigger on the same requests.

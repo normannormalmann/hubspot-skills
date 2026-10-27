@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "hubspot-sequences",
-      "description": "Build, edit, test and auto-enroll HubSpot sequences (Sales Hub) via n8n/API – English",
+      "description": "Build, edit and test HubSpot sequences (Sales Hub) and auto-enroll contacts via n8n/API – English",
       "source": "./",
       "strict": false,
       "author": {
